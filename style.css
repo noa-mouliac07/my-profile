@@ -1,0 +1,133 @@
+body {
+background-color: rgb(230,230,230);
+color: rgb(30,30,30);
+font-family: Georgia, serif;
+margin: 0;
+padding: 0;
+}
+
+/* Style only content divs */
+.bio-section,
+.school-section,
+.finance-section,
+.sustainability-section,
+.social-wrapper{
+background-color: white;
+padding:60px;
+margin: 90px;
+box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+border-radius: 5px;
+}
+
+@media (max-width: 760px) {
+.container {
+width: 600px;
+}
+}
+
+@media (max-width: 500px) {
+.container {
+width: 400px;
+}
+}
+
+
+/* Headings */
+h1 {
+color: rgb(0,0,0);
+font-family: Gergia, serif;
+font-weight: 300;
+letter-spacing: 1px;
+font-size: 40px;
+}
+h2 {
+color: rgb(10,10,10);
+font-weight: 400;
+}
+
+/* Paragraphs */
+p {
+color: rgb(70,70,70);
+font-size: 16px;
+line-height: 1.6;
+}
+
+/* Links */
+a {
+text-decoration: underline;
+color: #0066CC;
+}
+
+a:hover {
+color: #3399FF;
+}
+
+
+/* style.css file */
+.img-circle {
+border-radius: 50%;
+}
+
+.btn-blue {
+background-color: #0066CC;
+color: white;
+padding: 15px 20px;
+border-radius: 5px;
+text-decoration: none;
+display: inline-block;
+}
+.btn-blue:hover {
+background-color: #004C99;
+color: white;
+cursor: pointer;
+}
+
+
+#profile-pic {
+width: 120px;
+height: 120px;
+}
+
+
+/* Center everything text */
+.bio-section,
+.school-section,
+.finance-section,
+.sustainability-section,
+.social-wrapper {
+text-align: center;
+margin-top: 50px;
+}
+
+/* Reset default ul margin/padding */
+.social-wrapper .social-section {
+list-style: none;
+padding-left: 0px;
+text-align: center;
+}
+
+.social-section li {
+display: inline-block;
+padding: 10px;
+vertical-align: middle;
+}
+
+.social-section i {
+font-size: 50px;
+color: #0066CC;
+}
+
+.social-section i:hover {
+color: #004C99;
+}
+
+.social-wrapper {
+text-align: center;
+margin-top: 50px;
+}
+
+/*Remove default margins from the heading */
+.social-wrapper h2 {
+margin: 0 0 20px 0;
+font-size: 24px;
+}
